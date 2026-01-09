@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/"
+WRAPPER_DIR="$SCRIPT_DIR.mvn/wrapper"
+JAR="$WRAPPER_DIR/maven-wrapper.jar"
+if [ ! -f "$JAR" ]; then
+  echo "maven wrapper jar not found, downloading..."
+  mkdir -p "$WRAPPER_DIR"
+  if command -v curl >/dev/null 2>&1; then
+    curl -fsSL -o "$JAR" "https://repo1.maven.org/maven2/io/takari/maven-wrapper/0.5.6/maven-wrapper-0.5.6.jar"
+  elif command -v wget >/dev/null 2>&1; then
+    wget -q -O "$JAR" "https://repo1.maven.org/maven2/io/takari/maven-wrapper/0.5.6/maven-wrapper-0.5.6.jar"
+  else
+    echo "curl or wget not found. Please install one or install Maven manually." >&2
+    exit 1
+  fi
+fi
+
+exec java -jar "$JAR" "$@"

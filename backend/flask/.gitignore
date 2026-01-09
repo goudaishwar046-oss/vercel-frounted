@@ -1,0 +1,4 @@
+# Ignore instance DB and virtualenv
+instance/app.db
+venv/
+__pycache__/

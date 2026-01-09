@@ -1,0 +1,39 @@
+{
+  "student_login": {
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NzU0MTM1NywianRpIjoiNDRkN2ViYWUtMGY4Zi00ZDAxLTk3MTEtMGUxOGFjOGI0OTlhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjMiLCJuYmYiOjE3Njc1NDEzNTcsImNzcmYiOiJlMzdjOTMxYy1jYjM5LTQ4ZWItYTFlZS1hMTQ3YTA1YjVhNjYiLCJleHAiOjE3Njc1NDIyNTcsInVzZXIiOnsiaWQiOjMsInJvbGUiOiJzdHVkZW50IiwiZW1haWwiOiJzdHVkZW50QGV4YW1wbGUuY29tIn19.eytaSKceyVQtKFP3RJqQG-OurivoafyEyq74_DUfFdI",
+    "user": { "id": 3, "name": "Student", "role": "student" }
+  },
+  "scholarships": [
+    {
+      "id": 1,
+      "title": "Merit Scholarship",
+      "description": "For meritorious students",
+      "eligibility": "GPA > 8",
+      "amount": "10000",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "title": "Need-based Scholarship",
+      "description": "For students with financial need",
+      "eligibility": "Family income < 5L",
+      "amount": "20000",
+      "status": "active"
+    }
+  ],
+  "apply_response": { "msg": "submitted", "id": 3 },
+  "admin_login": {
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2NzU0MDY5OSwianRpIjoiN2RlOWExZjItMGM1YS00N2Q1LTgyZTUtYjQ3YzQ5ZDkwZmM1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6eyJpZCI6MSwicm9sZSI6ImFkbWluIiwiZW1haWwiOiJhZG1pbkBleGFtcGxlLmNvbSJ9LCJuYmYiOjE3Njc1NDA2OTksImNzcmYiOiJmYzIzMDM1MS04Y2I0LTQ4NDAtYWRmOC1mYjg1MTU2Y2NkM2QiLCJleHAiOjE3Njc1NDE1OTl9.nCPxGLlzByRK8K_Fw2q1ZvIRoeGY6hXYH7QXfK1gynQ",
+    "user": { "id": 1, "name": "Admin", "role": "admin" }
+  },
+  "verify_response": { "msg": "updated" },
+  "applications": [
+    {
+      "id": 3,
+      "student_id": 3,
+      "scholarship_id": 1,
+      "status": "verified",
+      "submitted_at": "2026-01-04T20:00:00"
+    }
+  ]
+}

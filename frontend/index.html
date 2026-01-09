@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scholarship Portal - Starter</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="container">
+      <a class="brand" href="#">Scholarship Portal</a>
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#register">Register</a>
+        <a href="#login">Login</a>
+        <a href="dashboard.html">Dashboard</a>
+        <select id="backendSelect" title="Select API backend" style="margin-left:12px;padding:4px">
+          <option value="auto">Auto</option>
+          <option value="flask">Flask (5000)</option>
+          <option value="spring">Spring (8080)</option>
+        </select>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="home">
+      <h1>Welcome</h1>
+      <p>Browse available scholarships and apply after login.</p>
+      <div id="scholarships"></div>
+    </section>
+
+    <section id="register">
+      <h2>Register</h2>
+      <form id="registerForm">
+        <input name="name" placeholder="Name" required />
+        <input name="email" placeholder="Email" required />
+        <input name="password" placeholder="Password" type="password" required />
+        <select name="role"><option value="student">Student</option><option value="institution">Institution</option></select>
+        <button>Register</button>
+      </form>
+      <div id="registerMsg"></div>
+    </section>
+
+    <section id="login">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input name="email" placeholder="Email" required />
+        <input name="password" placeholder="Password" type="password" required />
+        <button>Login</button>
+      </form>
+      <div id="loginMsg"></div>
+    </section>
+  </main>
+
+  <script src="js/toast.js"></script>
+  <script src="js/backend.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

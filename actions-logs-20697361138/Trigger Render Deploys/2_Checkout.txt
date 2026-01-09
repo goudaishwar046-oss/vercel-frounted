@@ -1,0 +1,74 @@
+﻿2026-01-04T18:36:21.5721880Z ##[group]Run actions/checkout@v4
+2026-01-04T18:36:21.5722742Z with:
+2026-01-04T18:36:21.5723434Z   repository: goudaishwar046-oss/new-project1
+2026-01-04T18:36:21.5724178Z   token: ***
+2026-01-04T18:36:21.5724558Z   ssh-strict: true
+2026-01-04T18:36:21.5724969Z   ssh-user: git
+2026-01-04T18:36:21.5725361Z   persist-credentials: true
+2026-01-04T18:36:21.5725805Z   clean: true
+2026-01-04T18:36:21.5726194Z   sparse-checkout-cone-mode: true
+2026-01-04T18:36:21.5726676Z   fetch-depth: 1
+2026-01-04T18:36:21.5727058Z   fetch-tags: false
+2026-01-04T18:36:21.5727456Z   show-progress: true
+2026-01-04T18:36:21.5727852Z   lfs: false
+2026-01-04T18:36:21.5728221Z   submodules: false
+2026-01-04T18:36:21.5728622Z   set-safe-directory: true
+2026-01-04T18:36:21.5729308Z env:
+2026-01-04T18:36:21.5729731Z   RENDER_API_URL: https://api.render.com/v1
+2026-01-04T18:36:21.5730257Z ##[endgroup]
+2026-01-04T18:36:21.6822966Z Syncing repository: goudaishwar046-oss/new-project1
+2026-01-04T18:36:21.6825365Z ##[group]Getting Git version info
+2026-01-04T18:36:21.6826177Z Working directory is '/home/runner/work/new-project1/new-project1'
+2026-01-04T18:36:21.6827141Z [command]/usr/bin/git version
+2026-01-04T18:36:21.6934501Z git version 2.52.0
+2026-01-04T18:36:21.6961096Z ##[endgroup]
+2026-01-04T18:36:21.6976215Z Temporarily overriding HOME='/home/runner/work/_temp/c4c6b785-2b01-411c-8843-48f9183df04b' before making global git config changes
+2026-01-04T18:36:21.6977627Z Adding repository directory to the temporary git global config as a safe directory
+2026-01-04T18:36:21.6989714Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/new-project1/new-project1
+2026-01-04T18:36:21.7031097Z Deleting the contents of '/home/runner/work/new-project1/new-project1'
+2026-01-04T18:36:21.7035098Z ##[group]Initializing the repository
+2026-01-04T18:36:21.7039243Z [command]/usr/bin/git init /home/runner/work/new-project1/new-project1
+2026-01-04T18:36:21.7168325Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-01-04T18:36:21.7169492Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-01-04T18:36:21.7170603Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-01-04T18:36:21.7171649Z hint: call:
+2026-01-04T18:36:21.7172048Z hint:
+2026-01-04T18:36:21.7172565Z hint: 	git config --global init.defaultBranch <name>
+2026-01-04T18:36:21.7173439Z hint:
+2026-01-04T18:36:21.7174058Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-01-04T18:36:21.7175043Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-01-04T18:36:21.7175820Z hint:
+2026-01-04T18:36:21.7176224Z hint: 	git branch -m <name>
+2026-01-04T18:36:21.7176706Z hint:
+2026-01-04T18:36:21.7177354Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-01-04T18:36:21.7185049Z Initialized empty Git repository in /home/runner/work/new-project1/new-project1/.git/
+2026-01-04T18:36:21.7197034Z [command]/usr/bin/git remote add origin https://github.com/goudaishwar046-oss/new-project1
+2026-01-04T18:36:21.7232200Z ##[endgroup]
+2026-01-04T18:36:21.7232925Z ##[group]Disabling automatic garbage collection
+2026-01-04T18:36:21.7236698Z [command]/usr/bin/git config --local gc.auto 0
+2026-01-04T18:36:21.7265195Z ##[endgroup]
+2026-01-04T18:36:21.7265871Z ##[group]Setting up auth
+2026-01-04T18:36:21.7272249Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-01-04T18:36:21.7303938Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-01-04T18:36:21.7652288Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-01-04T18:36:21.7682246Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-01-04T18:36:21.7903023Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-01-04T18:36:21.7934906Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-01-04T18:36:21.8169078Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-01-04T18:36:21.8205323Z ##[endgroup]
+2026-01-04T18:36:21.8206600Z ##[group]Fetching the repository
+2026-01-04T18:36:21.8214475Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +dbf0be28db2c1254a7513c0bb5f0ab96cd79eacf:refs/remotes/origin/main
+2026-01-04T18:36:22.0436404Z From https://github.com/goudaishwar046-oss/new-project1
+2026-01-04T18:36:22.0437818Z  * [new ref]         dbf0be28db2c1254a7513c0bb5f0ab96cd79eacf -> origin/main
+2026-01-04T18:36:22.0479591Z ##[endgroup]
+2026-01-04T18:36:22.0480694Z ##[group]Determining the checkout info
+2026-01-04T18:36:22.0483665Z ##[endgroup]
+2026-01-04T18:36:22.0486998Z [command]/usr/bin/git sparse-checkout disable
+2026-01-04T18:36:22.0541505Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-01-04T18:36:22.0572658Z ##[group]Checking out the ref
+2026-01-04T18:36:22.0581067Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-01-04T18:36:22.0663396Z Switched to a new branch 'main'
+2026-01-04T18:36:22.0666354Z branch 'main' set up to track 'origin/main'.
+2026-01-04T18:36:22.0679876Z ##[endgroup]
+2026-01-04T18:36:22.0722750Z [command]/usr/bin/git log -1 --format=%H
+2026-01-04T18:36:22.0758881Z dbf0be28db2c1254a7513c0bb5f0ab96cd79eacf

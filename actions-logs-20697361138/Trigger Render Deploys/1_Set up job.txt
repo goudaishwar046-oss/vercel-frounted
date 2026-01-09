@@ -1,0 +1,30 @@
+﻿2026-01-04T18:36:20.8964261Z Current runner version: '2.330.0'
+2026-01-04T18:36:20.8989256Z ##[group]Runner Image Provisioner
+2026-01-04T18:36:20.8990175Z Hosted Compute Agent
+2026-01-04T18:36:20.8990692Z Version: 20251211.462
+2026-01-04T18:36:20.8991271Z Commit: 6cbad8c2bb55d58165063d031ccabf57e2d2db61
+2026-01-04T18:36:20.8992037Z Build Date: 2025-12-11T16:28:49Z
+2026-01-04T18:36:20.8992688Z Worker ID: {dbbbeb68-e5bd-44aa-8808-70743bc75522}
+2026-01-04T18:36:20.8993642Z ##[endgroup]
+2026-01-04T18:36:20.8994299Z ##[group]Operating System
+2026-01-04T18:36:20.8994879Z Ubuntu
+2026-01-04T18:36:20.8995312Z 24.04.3
+2026-01-04T18:36:20.8995848Z LTS
+2026-01-04T18:36:20.8996266Z ##[endgroup]
+2026-01-04T18:36:20.8996745Z ##[group]Runner Image
+2026-01-04T18:36:20.8997339Z Image: ubuntu-24.04
+2026-01-04T18:36:20.8997859Z Version: 20251215.174.1
+2026-01-04T18:36:20.8998837Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20251215.174/images/ubuntu/Ubuntu2404-Readme.md
+2026-01-04T18:36:20.9000274Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20251215.174
+2026-01-04T18:36:20.9001437Z ##[endgroup]
+2026-01-04T18:36:20.9002521Z ##[group]GITHUB_TOKEN Permissions
+2026-01-04T18:36:20.9004955Z Contents: read
+2026-01-04T18:36:20.9005470Z Metadata: read
+2026-01-04T18:36:20.9006147Z Packages: read
+2026-01-04T18:36:20.9006604Z ##[endgroup]
+2026-01-04T18:36:20.9009355Z Secret source: Actions
+2026-01-04T18:36:20.9010205Z Prepare workflow directory
+2026-01-04T18:36:20.9462321Z Prepare all required actions
+2026-01-04T18:36:20.9519428Z Getting action download info
+2026-01-04T18:36:21.2865098Z Download action repository 'actions/checkout@v4' (SHA:34e114876b0b11c390a56381ad16ebd13914f8d5)
+2026-01-04T18:36:21.4885748Z Complete job name: Trigger Render Deploys
